@@ -6,4 +6,4 @@ Below are the minutes of the CGNS Steering Committee meetings and telecons. A te
 
 *  [[2025]]
 
-Note template: [[Template]]
+Meeting Notes Template: [[Template]]
