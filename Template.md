@@ -2,12 +2,22 @@
 
 # 2025-mm-dd
 
+## Steering Committee Issues
+
 ## *__Old Action Items__*
 
 (Presumably, none.)
 
-# __*Agenda*__
-* 
+# __*Discussion Topics*__
+*
+
+# __*New Business*__
+
+# __*Participants*__
+
+# __*Schedule next meeting*__
+
+📆 Month Day, 10:00 AM EST (US)
 
 ## *__Minutes__*
 *
