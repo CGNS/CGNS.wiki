@@ -1,4 +1,6 @@
-# 2025  Editing Template
+# 2025 Editing Template
+
+---- Cut here ---- 
 
 # 2025-mm-dd
 
@@ -15,30 +17,29 @@
 
 # __*Participants*__
 
-Stavros Arestis (Beta Cae)
-Patrick Baker
-Scot Breitenfeld ✅
-Julien Coulet
-Simone Crippa
-Earl Duque P
-Tony Garratt
-David Gutzwiller
-David Gutzwiller
-Stephen Guzik
-Koen Hillewaert
-Scott Imlay
-Dmitry S Kamenetskiy
-Tobias Leicht
-Mark Lohry
-Alexandre Minot (Convergent Science)
-Vicky Moschou
-Matthias Möller
-Mickael Philit
-Marc Poinot
-Arun Rao
-Gregory Sjaardema
-Giorgos Strofylas (Beta Cae)
-Zj Wang
+Stavros Arestis (Beta Cae)     
+Patrick Baker     
+Scot Breitenfeld ✅    
+Julien Coulet     
+Simone Crippa     
+Earl Duque P     
+Tony Garratt     
+David Gutzwiller     
+Stephen Guzik     
+Koen Hillewaert     
+Scott Imlay     
+Dmitry S Kamenetskiy     
+Tobias Leicht     
+Mark Lohry     
+Alexandre Minot (Convergent Science)     
+Vicky Moschou     
+Matthias Möller     
+Mickael Philit     
+Marc Poinot     
+Arun Rao     
+Gregory Sjaardema     
+Giorgos Strofylas (Beta Cae)     
+Zj Wang     
 
 ✅ In Attendance
 
