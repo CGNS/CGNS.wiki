@@ -1,0 +1,19 @@
+2026.md
+  s_58541cfde538a5::t_e8a50fd28cb37c 62-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "b7cad1bcd2e6863e6e2e6036f278aba33fc344fd",
+  "prompts": {},
+  "sessions": {
+    "s_58541cfde538a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e233c360-a3a9-4947-88e1-de5dd8cb53f6",
+        "model": "claude-opus-5"
+      },
+      "human_author": "M. Scot Breitenfeld <brtnfld@hdfgroup.org>"
+    }
+  }
+}
