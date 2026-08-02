@@ -1,0 +1,21 @@
+2026.md
+  s_5428cac5e39054::t_b27a8b8150f87b 24-25
+  s_5428cac5e39054::t_1a89e48614eac1 19-23,26-27
+  s_5428cac5e39054::t_1658b7978d23f1 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "4c2eaa2d86a12305bf06730656e34a84f1a21b95",
+  "prompts": {},
+  "sessions": {
+    "s_5428cac5e39054": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ed8dc27e-a7b2-49df-9d8e-680c0cbaccb2",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "M. Scot Breitenfeld <brtnfld@hdfgroup.org>"
+    }
+  }
+}
