@@ -1,0 +1,14 @@
+2026.md
+  h_ec7c85911bb3c3 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b4054280eacfbabe9c5f20acf1470b03f45270d8",
+  "prompts": {},
+  "humans": {
+    "h_ec7c85911bb3c3": {
+      "author": "M. Scot Breitenfeld <brtnfld@hdfgroup.org>"
+    }
+  }
+}
