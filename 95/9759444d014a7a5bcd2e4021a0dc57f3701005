@@ -1,0 +1,19 @@
+2026.md
+  s_f7de8cf17000f5::t_1e1db49974cd2b 45,53,58-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "959759444d014a7a5bcd2e4021a0dc57f3701005",
+  "prompts": {},
+  "sessions": {
+    "s_f7de8cf17000f5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aabd2ebf-5424-4b97-8144-257919773582",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "M. Scot Breitenfeld <brtnfld@hdfgroup.org>"
+    }
+  }
+}
